@@ -23,28 +23,28 @@ I believe in building with purpose, learning through experimentation, and contin
 
 ---
 
-## My Brands
+## Studios
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### BADCOOL INTERACTIVE
+### Badcool Interactive
 
-Independent game development.
+*Independent game development*
 
-Focused on atmospheric worlds, meaningful stories, engaging gameplay, and memorable experiences.
+Atmospheric worlds, character-driven stories, and playful systems.
 
-[Explore Badcool Interactive](https://github.com/Badcool-Interactive)
+[Explore the studio →](https://github.com/Badcool-Interactive)
 
 </td>
 <td width="50%" valign="top">
 
-### BADCOOL FORGE
+### Badcool Forge
 
-Software and technology development.
+**Coming soon**
 
-Focused on developer utilities, automation, experimentation, and practical technical solutions.
+Developer tools, automation, and experimental software.
 
 </td>
 </tr>
@@ -54,14 +54,17 @@ Focused on developer utilities, automation, experimentation, and practical techn
 
 ## Selected Projects
 
-| Project | Description | Status |
-|:--------|:------------|:-------|
-| **KAVI: Letters to Lia** | An atmospheric, narrative-driven 2D adventure. | In development |
-| **VOLT/RUN** | A robot-based runner set in a dynamic technological world. | In development |
-| **Ragdoll Reign** | A physics-driven archery survival game. | In development |
-| **NeoRain** | A classic digital rain screensaver experiment. | Public |
-| **NeoRain Visualizer** | A modern reimagining of the original NeoRain. | Experimental |
-| **HR Training Lab** | An educational infrastructure, database, and web application project. | Learning project |
+### [KAVI: Letters to Lia](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia)
+
+*In development* · An atmospheric 2D adventure that puts the story at the center.
+
+### NeoRain Visualizer
+
+*Experimental* · A digital rain visualizer with customizable glyphs, lighting, and themes.
+
+### HR Training Lab
+
+*Learning project* · A hands-on lab covering IT infrastructure, database design, and web application development.
 
 ---
 
